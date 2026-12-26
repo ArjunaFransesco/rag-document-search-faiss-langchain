@@ -120,3 +120,4 @@ jupyter notebook notebooks/rag_document_search_faiss_langchain_pipeline.ipynb
 <!-- Last Maintenance Audit: 2026-12-26 -->
 <!-- Audit Sync: 09:01:25.284003 #19 -->
 <!-- Audit Sync: 09:02:03.434568 #27 -->
+<!-- Audit Sync: 09:02:06.360845 #24 -->
